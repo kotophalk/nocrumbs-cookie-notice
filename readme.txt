@@ -29,6 +29,11 @@ A lightweight, zero-bloat cookie consent notice plugin for WordPress. Compliant 
 3. If no cookie is found, the banner smoothly fades in.
 4. After clicking "OK", a cookie is set for 30 days and the banner disappears.
 
+= Further Reading =
+
+* Technical write-up on how the plugin was built to eliminate LCP impact (in Russian): [How to save LCP on cookie notices](https://stodum.ru/kak-sekonomit-lcp-na-kukah-pishem-mikroplagin-dlya-wordpress/)
+* More zero-bloat SEO and WordPress tools: [Delosvod](https://delosvod.ru/)
+
 == Installation ==
 
 1. Upload the `nocrumbs-cookie-notice` folder to the `/wp-content/plugins/` directory.
